@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1779204327 source:d:\compiler\compiler dfa\main.cpp
+	<iostream>
+	<string>
+
